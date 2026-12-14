@@ -1,0 +1,10 @@
+{
+  "run_id": "20261205-2147_otso-degree-truncation-usfq_b628a7d",
+  "git_commit": "eff9f1142d496dcfcb3af5df4ab79af0ab877ac3",
+  "git_dirty": false,
+  "script": "scripts/fig_poster.py",
+  "data_files": [
+    "runs/20261205-2147_otso-degree-truncation-usfq_b628a7d/truncation.csv",
+    "runs/20261209-0227_cutoff-eccentric-usfq_610bfe4/cutoffs.csv"
+  ]
+}

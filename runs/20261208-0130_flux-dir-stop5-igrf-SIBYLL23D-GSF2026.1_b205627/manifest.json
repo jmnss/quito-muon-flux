@@ -1,0 +1,218 @@
+{
+  "run_id": "20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627",
+  "git_commit": "b2056279f37b89c01e92c0031f633911bd654b13",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "6cf97b187ac402b786e059c18f27437dd088decb",
+    "dirty": true,
+    "dirty_files": [
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/directions.csv",
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/manifest.json",
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/summary.md",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/cutoffs.csv",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A0_2027.0.csv"
+    ]
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/flux_directions.py --cutoffs runs/20261207-1717_cutoff-directions-usfq-stop5_16cc7d3/cutoffs.csv --interaction SIBYLL23D --primary GSF2026.1 --topic flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1",
+  "config": {
+    "cutoffs": "runs/20261207-1717_cutoff-directions-usfq-stop5_16cc7d3/cutoffs.csv",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "topic": "flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1",
+    "runs_dir": "runs",
+    "interaction": "SIBYLL23D",
+    "primary": "GSF2026.1"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "baseline": {
+      "interaction_model": "SIBYLL23D",
+      "primary": "GSF2026.1",
+      "time_interval": null,
+      "density": [
+        "CORSIKA",
+        [
+          "BK_USStd",
+          null
+        ]
+      ],
+      "theta_deg": 0.0
+    },
+    "model": {
+      "interaction_model": "SIBYLL23D",
+      "primary": "GSF2026.1",
+      "time_interval": null,
+      "density": [
+        "CORSIKA",
+        [
+          "BK_USStd",
+          null
+        ]
+      ],
+      "theta_deg": 0.0
+    },
+    "note": "theta set per zenith; slant depth X(h, Z)",
+    "directions": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        15.0,
+        0.0
+      ],
+      [
+        15.0,
+        45.0
+      ],
+      [
+        15.0,
+        90.0
+      ],
+      [
+        15.0,
+        135.0
+      ],
+      [
+        15.0,
+        180.0
+      ],
+      [
+        15.0,
+        225.0
+      ],
+      [
+        15.0,
+        270.0
+      ],
+      [
+        15.0,
+        315.0
+      ],
+      [
+        30.0,
+        0.0
+      ],
+      [
+        30.0,
+        45.0
+      ],
+      [
+        30.0,
+        90.0
+      ],
+      [
+        30.0,
+        135.0
+      ],
+      [
+        30.0,
+        180.0
+      ],
+      [
+        30.0,
+        225.0
+      ],
+      [
+        30.0,
+        270.0
+      ],
+      [
+        30.0,
+        315.0
+      ],
+      [
+        45.0,
+        0.0
+      ],
+      [
+        45.0,
+        45.0
+      ],
+      [
+        45.0,
+        90.0
+      ],
+      [
+        45.0,
+        135.0
+      ],
+      [
+        45.0,
+        180.0
+      ],
+      [
+        45.0,
+        225.0
+      ],
+      [
+        45.0,
+        270.0
+      ],
+      [
+        45.0,
+        315.0
+      ],
+      [
+        60.0,
+        0.0
+      ],
+      [
+        60.0,
+        45.0
+      ],
+      [
+        60.0,
+        90.0
+      ],
+      [
+        60.0,
+        135.0
+      ],
+      [
+        60.0,
+        180.0
+      ],
+      [
+        60.0,
+        225.0
+      ],
+      [
+        60.0,
+        270.0
+      ],
+      [
+        60.0,
+        315.0
+      ]
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261207-1717_cutoff-directions-usfq-stop5_16cc7d3/cutoffs.csv": "60a55931f1eb2e8303de97e2c0e48d5e1cc0c0085e99c4cb6f3e5577c595ea63",
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5"
+  },
+  "outputs": [
+    "directions.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 1359.5063782999641,
+  "peak_rss_MB": 1220.453125,
+  "peak_rss_children_MB": 48.12109375,
+  "status": "ok",
+  "notes": ""
+}

@@ -1,0 +1,12 @@
+# Compuerta de la fase 2c (campo externo T89c). Fijada en el commit 0809de0 (2026-12-03 03:43 hora local), ANTES de correr cortes con campo externo
+# (nuestro trazador u OTSO). Decisión delegada (JMN: "Pre apruebo todo lo que tu decidas"); docs/NOTES.md, "Fase 2c".
+# Referencia: OTSO 1.3.15 (código independiente; Larsen, Mishev y Usoskin 2023), mismo campo interno (Custom Gauss con
+# nuestros coeficientes IGRF-14), externalmag TSY89c con Kp, magnetopausa = esfera de 25 Re, inicio y choque a 20 km GDZ.
+# No hay un valor publicado con esta configuración: es un chequeo código a código, como el de la 2b (LOG.md 2026-12-01).
+site: usfq_cumbaya
+epoch: 2027.0
+kp: [0.0, 3.0, 6.0]
+utc: ["2027-03-21T00:00", "2027-03-21T06:00", "2027-03-21T12:00", "2027-03-21T18:00"]
+quantity: R_C_GV (vertical, efectivo)
+tolerance_GV: 0.1          # la misma de la 2b
+rule: all                  # 12/12

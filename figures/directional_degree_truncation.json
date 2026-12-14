@@ -1,0 +1,9 @@
+{
+  "run_id": "20261205-2147_otso-degree-truncation-usfq_b628a7d",
+  "git_commit": "ef816688c2d8f43ed7ddef5a93c7764bc35b9136",
+  "git_dirty": true,
+  "script": "scripts/fig_truncation.py",
+  "data_files": [
+    "runs/20261205-2147_otso-degree-truncation-usfq_b628a7d/truncation.csv"
+  ]
+}

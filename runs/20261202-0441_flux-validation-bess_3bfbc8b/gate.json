@@ -1,0 +1,17 @@
+{
+  "gate": "config/gate_phase3_bess.yaml",
+  "tolerance_rel": 0.2,
+  "sites": {
+    "norikura": {
+      "n_bins": 31,
+      "n_within": 31,
+      "max_abs_dev": 0.14298394973603312
+    },
+    "tsukuba": {
+      "n_bins": 40,
+      "n_within": 40,
+      "max_abs_dev": 0.11136819371558904
+    }
+  },
+  "passed": true
+}

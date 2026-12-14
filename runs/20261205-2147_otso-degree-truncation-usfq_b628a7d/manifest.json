@@ -1,0 +1,114 @@
+{
+  "run_id": "20261205-2147_otso-degree-truncation-usfq_b628a7d",
+  "git_commit": "b628a7db27e5f1f2d9c54fe37e247fb20de2fa81",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "HANDOFF.md",
+    "runs/_t6_dip.log",
+    "runs/_t6_igrf.log",
+    "runs/_t6_queue.out",
+    "runs/_trunc.out"
+  ],
+  "git_at_end": {
+    "commit": "d5b7c9b4d2a49dbcb37fc83e0e457c358e893e5e",
+    "dirty": true,
+    "dirty_files": [
+      "HANDOFF.md",
+      "runs/_t6_dip.log",
+      "runs/_t6_igrf.log",
+      "runs/_t6_queue.out",
+      "runs/_trunc.out"
+    ]
+  },
+  "branch": "night/2026-12-05",
+  "command": ".venv-otso/bin/python scripts/otso_degree_truncation.py --degrees 1 2 3 4 6 13",
+  "config": {
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "coeffs": null,
+    "degrees": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      13
+    ],
+    "dR": 0.01,
+    "R_start": 50.0,
+    "zenith_step": 15.0,
+    "max_zenith": 75.0,
+    "azimuth_step": 15.0,
+    "start_alt_km": 20.0,
+    "r_escape": 25.0,
+    "maxsteps": 200000,
+    "cores": 4,
+    "ref_run": "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b",
+    "topic": "otso-degree-truncation-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": null,
+    "PyYAML": "6.0.4",
+    "MCEq": null,
+    "crflux": null,
+    "globalsplinefit": null,
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "definitions": "see module docstring",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "effective_degrees": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "6": 6,
+      "13": 13
+    },
+    "checks_ok": true,
+    "checks": {
+      "N1_vs_dipole_ours": [
+        0.0,
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "N13_vs_igrf_ours": [
+        0.0,
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_dipole_ours_dR0.01.csv": "626383a6a61f56e69afd400ab1c7980f2956b7709ff8769fb6c754f26377b72d",
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_igrf_ours_dR0.01.csv": "f67b73795ad1f444af5364d4ccd0e219f17484a6e0361ee02c44acb73b12d171",
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5"
+  },
+  "outputs": [
+    "skymap_N1.csv",
+    "skymap_N2.csv",
+    "skymap_N3.csv",
+    "skymap_N4.csv",
+    "skymap_N6.csv",
+    "skymap_N13.csv",
+    "truncation.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 436.4590040789917,
+  "peak_rss_MB": 149.82421875,
+  "peak_rss_children_MB": 149.82421875,
+  "status": "ok",
+  "notes": ""
+}

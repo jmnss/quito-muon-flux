@@ -1,0 +1,23 @@
+# Compuerta publicada de la fase 2c. Fijada en el commit 49a16f2 (2026-12-03 03:49 hora local), ANTES de correr nuestro trazador en esta configuración.
+# Adenda (commit posterior, también antes de la corrida; revisión independiente): diferencias declaradas 2 y 3 y la clave epoch. Tolerancia y regla sin cambios.
+# Decisión delegada (JMN: "Pre apruebo todo lo que tu decidas"); docs/NOTES.md, "Fase 2c".
+reference: refs_pending/smartshea1999_t89_450km_andes.csv
+reference_sha256: 7b26a13e79ff7d497f66eb5fb56c5ed58e74f10fabe6b03c5a5479e613b19edb
+source: SmartShea1999-SH3.6.28 Tabla 1 (Kp 0) y SmartShea1999-SH3.6.29 Tabla 1 (Kp 5) (docs/references.md)
+configuration:
+  internal_field: 'IGRF-14 en 1995.0 (DGRF 1995; la fuente usó IGRF 1995 de Sabaka et al. 1997: diferencia declarada, no corregida)'
+  external_field: T89c, iopt = 1 (Kp 0) y 6 (Kp 5)
+  utc: ["1995-01-01T00:00", "1995-01-01T06:00", "1995-01-01T12:00", "1995-01-01T18:00"]   # R_C = media de las 4
+  start: 'r = 6821.2 km geocéntrico (= 450 km sobre 6371.2 km), dirección radial; latitud de la tabla tomada como geocéntrica'
+  crash: '20 km sobre el elipsoide WGS84 (la fuente: "international reference ellipsoid")'
+  escape: 'r >= 25 a (la frontera de la fuente no está declarada en el texto)'
+  dR_GV: 0.01
+epoch: 1995.0
+declared_differences:
+  1: "campo interno: DGRF 1995 de IGRF-14 frente a IGRF 1995 (Sabaka et al. 1997) de la fuente"
+  2: "modelo externo: T89c (revisión de 1992, geopack.t89) frente a 'Tsyganenko (1989)' citado por la fuente"
+  3: "combinación interno + externo: suma directa de campos en GSM (cutoff.external) frente a 'the method described by Flückiger and Kobel (1990)' (no leído)"
+  4: "frontera exterior: r = 25 a (la de la fuente no está en el texto)"
+quantity: R_C efectivo vertical, media de 4 UT
+tolerance_GV: 0.1     # la misma de la 2b
+rule: all             # 12/12

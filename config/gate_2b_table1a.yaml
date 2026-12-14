@@ -1,0 +1,10 @@
+# Phase 2b gate, alternative reference (delegated decision 2026-12-02; docs/NOTES.md "Decisiones delegadas del 2026-12-02").
+# Fixed BEFORE running our tracer on these points. Never edit to make the gate pass.
+reference: refs_pending/smartshea2019_table1a_subset.csv   # SmartShea2019 Table 1A, rows 50,45,5,0,-5 (60 points)
+reference_sha256: ba07b451cb7239143470792feb759e296b90b43c5d271649463d47963ff47eb4
+quantity: R_C_GV            # effective vertical cutoff
+tolerance_GV: 0.1           # same as the original 2b gate (docs/plan.md)
+pass_rule: all              # every one of the 60 points within tolerance
+field: refs/igrf12/igrf12coeffs.txt
+epoch: 2015.0
+tracer_settings: production defaults of scripts/cutoff_points.py (dR 0.01 GV, rtol 1e-8, s_max 1000 a, max_step 0.05 a, start/crash 20 km, solid Earth)

@@ -1,0 +1,12 @@
+zero shift: residuals (OTSO map - S&S): [-0.04 -0.34 -0.36  0.11 -0.18 -0.18  0.17 -0.04 -0.01] rms 0.198
+best uniform shift: dlat = -0.55 deg, dlon = +3.00 deg, rms = 0.137 GV
+residuals at best shift: [ 0.005 -0.223 -0.245  0.078 -0.135 -0.142  0.105 -0.051 -0.034] max |res| 0.245
+  (+5, 270): S&S 12.12  map at shifted point 12.12
+  (+5, 285): S&S 12.57  map at shifted point 12.35
+  (+5, 300): S&S 13.13  map at shifted point 12.89
+  (+0, 270): S&S 12.43  map at shifted point 12.51
+  (+0, 285): S&S 12.65  map at shifted point 12.52
+  (+0, 300): S&S 12.95  map at shifted point 12.81
+  (-5, 270): S&S 12.52  map at shifted point 12.63
+  (-5, 285): S&S 12.53  map at shifted point 12.48
+  (-5, 300): S&S 12.57  map at shifted point 12.54

@@ -1,0 +1,6 @@
+# Subset of refs/smartshea2019_table1b_ecuador.csv (rows copied by script, not retyped) for the max_step study
+# of phase 2b (2026-12-01): (5,285) and (5,300) have the largest deltas; (5,270) is the only point with a penumbra.
+lat_deg,lon_E_deg,R_C_GV
+5,270,12.12
+5,285,12.57
+5,300,13.13

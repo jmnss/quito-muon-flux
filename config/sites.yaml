@@ -1,0 +1,62 @@
+# Observation sites. ONLY values provided by José Miguel. Never invent or recall from memory.
+# Coordinates: geodetic WGS84 latitude/longitude in degrees, altitude above mean sea level in m.
+usfq_cumbaya:
+  name: "USFQ, Cumbayá (reference site)"
+  lat_deg: -0.1981981981981982
+  lon_deg: -78.4329078863361
+  alt_m: 2320
+  source: "Raspberry Shake station metadata (instrument next to the CosmicWatch), provided by JMN 2026-11-29"
+  notes: >
+    lat = -22/111 exactly (repeating decimal): possibly a computed or precision-reduced value. Horizontal
+    uncertainty of ~0.01 deg (~1 km) is negligible for cutoff rigidity; altitude datum (MSL vs ellipsoid) to confirm.
+
+# ---- Sites chosen by Claude from cited sources (delegated by JMN 2026-11-30; verified against local text) ----
+tulcan:
+  name: Tulcán (INAMHI M059 'TULCAN AEROPUERTO')
+  lat_deg: 0.8166666666666667
+  lon_deg: -77.7
+  alt_m: 2934
+  source: 'INAMHI, Anuario Meteorológico 2004 Nro. 44, "Inventario de Estaciones Meteorológicas", PDF p. 193: "M059 TULCAN AEROPUERTO AR 30 0° 49 '' 0\" N 77 ° 42 '' 0\" W 2934" (literature/downloaded/sites/INAMHI_AnuarioMeteorologico_2004_Nro44.pdf).
+    Chosen by Claude (delegated by JMN 2026-11-30).'
+quito_lago:
+  name: Quito, LAGO site UIO (ARTI 2022)
+  lat_deg: -0.2
+  lon_deg: -78.5
+  alt_m: 2800
+  source: 'SarmientoCano2022 (EPJC 82:1019), Table 1, p. 9: "UIO Quito Ecuador (0.20 S, 78.5 W) Tropical 2800 12.2" (literature/pdfs/s10052-022-10883-z.pdf). Coordinates given to 0.01-0.1 deg. Chosen by
+    Claude (delegated by JMN 2026-11-30) to compare with ARTI Rc = 12.2 GV.'
+riobamba:
+  name: Riobamba (INAMHI M057 'RIOBAMBA AEROPUERTO')
+  lat_deg: -1.65
+  lon_deg: -78.65
+  alt_m: 2760
+  source: 'INAMHI, Anuario Meteorológico 2004 Nro. 44, "Inventario de Estaciones Meteorológicas", PDF p. 191: "M057 RIOBAMBA AEROPUERTO AR 260 1° 39 '' 0\" S 78 ° 39 '' 0\" W 2760". Chosen by Claude (delegated
+    by JMN 2026-11-30).'
+cuenca:
+  name: Cuenca (INAMHI M067 'CUENCA AEROPUERTO')
+  lat_deg: -2.8866666666666667
+  lon_deg: -78.98333333333333
+  alt_m: 2516
+  source: 'INAMHI, Anuario Meteorológico 2004 Nro. 44, "Inventario de Estaciones Meteorológicas", PDF p. 183: "M067 CUENCA AEROPUERTO AR 280 2° 53 '' 12 \" S 78 ° 59 '' 0\" W 2516". Chosen by Claude (delegated
+    by JMN 2026-11-30).'
+loja:
+  name: Loja (INAMHI M033 'LA ARGELIA-LOJA')
+  lat_deg: -4.036388888888889
+  lon_deg: -79.20111111111112
+  alt_m: 2160
+  source: 'INAMHI, Anuario Meteorológico 2004 Nro. 44, "Inventario de Estaciones Meteorológicas", PDF p. 186: "M033 LA ARGELIA-LOJA AP 280 4° 2'' 11 \" S 79 ° 12 '' 4\" W 2160". Chosen by Claude (delegated
+    by JMN 2026-11-30).'
+huancayo:
+  name: Huancayo Observatory, IGP (Peru)
+  lat_deg: -12.0
+  lon_deg: -75.3
+  alt_m: 3350
+  source: 'Ishitsuka 2015, Sun and Geosphere 10(2):173-176, p. 173: "located at geographic latitude 12.00 south and longitude 75.30 west at an elevation of 3,350" (literature/downloaded/sites/Ishitsuka2015_SunGeosphere_Huancayo.pdf).
+    Other sources give 3313-3400 m. Andean reference outside Ecuador; chosen by Claude (delegated by JMN 2026-11-30).'
+chacaltaya:
+  name: Chacaltaya, LAGO site CHA (Bolivia)
+  lat_deg: -16.35
+  lon_deg: -68.13
+  alt_m: 5240
+  source: 'SarmientoCano2022 (EPJC 82:1019), Table 1, p. 9: "CHA Chacaltaya Bolivia (16.35 S, 68.13 W) Subtropical summer 5240 11.6". The cosmic-ray laboratory itself is at 5220 m (SaavedraJones2001 p.
+    2). Andean reference outside Ecuador; chosen by Claude (delegated by JMN 2026-11-30).'

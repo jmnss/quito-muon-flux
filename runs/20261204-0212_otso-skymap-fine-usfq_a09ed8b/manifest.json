@@ -1,0 +1,90 @@
+{
+  "run_id": "20261204-0212_otso-skymap-fine-usfq_a09ed8b",
+  "git_commit": "a09ed8ba263119af2765a89f96e29c2671782a78",
+  "git_dirty": false,
+  "git_at_end": {
+    "commit": "419992ced365afc0b671daf03af420ea551a13a9",
+    "dirty": true
+  },
+  "branch": "night/2026-12-04",
+  "command": ".venv-otso/bin/python scripts/otso_directional.py --site usfq_cumbaya --epoch 2027.0 --dR 0.01 --azimuth-step 15 --max-zenith 75 --R-start 50 --cores 2 --topic otso-skymap-fine-usfq",
+  "config": {
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "coeffs": null,
+    "dR": [
+      0.01
+    ],
+    "R_start": 50.0,
+    "zenith_step": 15.0,
+    "max_zenith": 75.0,
+    "azimuth_step": 15.0,
+    "start_alt_km": 20.0,
+    "min_alt_km": null,
+    "r_escape": 25.0,
+    "maxsteps": 200000,
+    "cores": 2,
+    "ours": "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv",
+    "stormer": "runs/20261203-2032_feasibility-ew_c438571/stormer_vs_igrf.csv",
+    "topic": "otso-skymap-fine-usfq",
+    "runs_dir": "runs",
+    "otso_version": "1.3.15"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": null,
+    "PyYAML": "6.0.4",
+    "MCEq": null,
+    "crflux": null,
+    "globalsplinefit": null,
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "fields": [
+      "igrf_ours",
+      "dipole_ours",
+      "igrf_otso"
+    ],
+    "field_epoch": 2027.0,
+    "external": "none",
+    "rigidity_range_GV": [
+      0.0,
+      50.0
+    ],
+    "rigidity_steps_GV": [
+      0.01
+    ],
+    "integrator": "OTSO 4RK, max 1 % gyration period",
+    "escape_criterion": "sphere 25.0 Re",
+    "forbidden_criterion": "altitude < 20.0 km (GDZ) or > 200000 steps",
+    "start": "20.0 km geodetic, antiproton back-traced",
+    "directions": "Z 0..75.0 step 15.0, Az step 15.0",
+    "site": {
+      "key": "usfq_cumbaya",
+      "lat_deg": -0.1981981981981982,
+      "lon_deg": -78.4329078863361
+    }
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5",
+    "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv": "d5e4a18c138e8221d2c48ecf797c80617dc1adc361ce55b532865c272b7c59a4",
+    "runs/20261203-2032_feasibility-ew_c438571/stormer_vs_igrf.csv": "25a752a5580b826fb29dcb2bcac5f4e779067d61c46e4f494be5e38d489b7fbd",
+    ".venv-otso/lib/python3.13/site-packages/ppigrf/IGRF14.shc": "717f6dce821a8f2bfcc6a77f79cc227ba91f61aeb458d5433e8c72450d48f8e0"
+  },
+  "outputs": [
+    "compare.csv",
+    "summary.md",
+    "otso_skymap_*.csv",
+    "otso_readme_*.txt"
+  ],
+  "wall_time_s": 573.3405956240022,
+  "peak_rss_MB": 150.0546875,
+  "peak_rss_children_MB": 150.0546875,
+  "status": "ok",
+  "notes": "Diagnostic cross-check with an independent code (OTSO); separates field model from method."
+}

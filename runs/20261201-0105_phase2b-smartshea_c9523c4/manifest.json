@@ -1,0 +1,124 @@
+{
+  "run_id": "20261201-0105_phase2b-smartshea_c9523c4",
+  "git_commit": "c9523c4dc08368d3c1b9b35a524853c7d9cb82b9",
+  "git_dirty": false,
+  "branch": "feat/phase2a",
+  "command": ".venv/bin/python scripts/cutoff_points.py --grid refs/smartshea2019_table1b_ecuador.csv --coeffs refs/igrf12/igrf12coeffs.txt --epochs 2015.0 --topic phase2b-smartshea --n-workers 8",
+  "config": {
+    "sites": null,
+    "grid": "refs/smartshea2019_table1b_ecuador.csv",
+    "epochs": [
+      2015.0
+    ],
+    "coeffs": "refs/igrf12/igrf12coeffs.txt",
+    "start_alt_km": 20.0,
+    "start_factor": 1.5,
+    "dR": 0.01,
+    "forbidden_run": 1.0,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "n_workers": 8,
+    "topic": "phase2b-smartshea",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": null
+  },
+  "physics": {
+    "field_model": "IGRF (igrf12coeffs.txt), internal field only",
+    "field_epoch": [
+      2015.0
+    ],
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.01,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 1.5 x R_S until 1.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": 0.0,
+    "azimuth_deg": null,
+    "points": [
+      {
+        "point": "grid_5_270",
+        "lat_deg": 5.0,
+        "lon_deg": 270.0,
+        "R_ref_GV": 12.12
+      },
+      {
+        "point": "grid_5_285",
+        "lat_deg": 5.0,
+        "lon_deg": 285.0,
+        "R_ref_GV": 12.57
+      },
+      {
+        "point": "grid_5_300",
+        "lat_deg": 5.0,
+        "lon_deg": 300.0,
+        "R_ref_GV": 13.13
+      },
+      {
+        "point": "grid_0_270",
+        "lat_deg": 0.0,
+        "lon_deg": 270.0,
+        "R_ref_GV": 12.43
+      },
+      {
+        "point": "grid_0_285",
+        "lat_deg": 0.0,
+        "lon_deg": 285.0,
+        "R_ref_GV": 12.65
+      },
+      {
+        "point": "grid_0_300",
+        "lat_deg": 0.0,
+        "lon_deg": 300.0,
+        "R_ref_GV": 12.95
+      },
+      {
+        "point": "grid_-5_270",
+        "lat_deg": -5.0,
+        "lon_deg": 270.0,
+        "R_ref_GV": 12.52
+      },
+      {
+        "point": "grid_-5_285",
+        "lat_deg": -5.0,
+        "lon_deg": 285.0,
+        "R_ref_GV": 12.53
+      },
+      {
+        "point": "grid_-5_300",
+        "lat_deg": -5.0,
+        "lon_deg": 300.0,
+        "R_ref_GV": 12.57
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "refs/smartshea2019_table1b_ecuador.csv": "0d5ce74dfcacef9129fb381680b8017c9e5112fc814e8f5fdc3348062782095f",
+    "refs/igrf12/igrf12coeffs.txt": "a0eaf7451641b4423ab21cd3128a52787e3748c7971d9d11dd45c259c63bedce"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 1596.2780709949998,
+  "peak_rss_MB": 110.17578125,
+  "status": "ok",
+  "notes": ""
+}

@@ -1,0 +1,143 @@
+{
+  "run_id": "20261209-1159_phase2b-t1a_mid-rest-stop5_764ac76",
+  "git_commit": "764ac76a8385f402f6bc0ffd0933b8dd5a01375c",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "docs/drafts/poster_outline_v2.md",
+    "docs/drafts/quarknet_lista_2026-12-09.md",
+    "docs/references.md",
+    "literature/novelty.md",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/cutoffs.csv",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/manifest.json",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/scans/usfq_cumbaya_2027.0.csv",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/scans/usfq_cumbaya_Z45_A0_2027.0.csv",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/scans/usfq_cumbaya_Z45_A180_2027.0.csv",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/scans/usfq_cumbaya_Z60_A0_2027.0.csv",
+    "runs/20261209-1146_conv-stop5-dR0.01-dipole-usfq_764ac76/scans/usfq_cumbaya_Z60_A180_2027.0.csv"
+  ],
+  "git_at_end": {
+    "commit": "f99aa6f3403be0fb26e4e7541dadef9517d2d24f",
+    "dirty": false
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/cutoff_points.py --grid tmp/night9/t1a_mid_rest.csv --coeffs refs/igrf12/igrf12coeffs.txt --epochs 2015.0 --topic phase2b-t1a_mid-rest-stop5 --n-workers 7 --start-factor 5",
+  "config": {
+    "sites": null,
+    "grid": "tmp/night9/t1a_mid_rest.csv",
+    "grid_lats": null,
+    "epochs": [
+      2015.0
+    ],
+    "coeffs": "refs/igrf12/igrf12coeffs.txt",
+    "start_alt_km": 20.0,
+    "crash_alt_km": 20.0,
+    "start_factor": 5.0,
+    "start_radius_km": null,
+    "directions": null,
+    "dR": 0.01,
+    "forbidden_run": 5.0,
+    "strict_start_margin": false,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "max_step": 0.05,
+    "external": "none",
+    "internal": "igrf",
+    "max_degree": null,
+    "earth": "ellipsoid",
+    "kp": null,
+    "utc": null,
+    "n_workers": 7,
+    "topic": "phase2b-t1a_mid-rest-stop5",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "field_model": "IGRF (igrf12coeffs.txt), internal field only",
+    "max_degree": 13,
+    "eccentric_offset_km": null,
+    "field_epoch": [
+      2015.0
+    ],
+    "external_kp": null,
+    "external_utc": null,
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.01,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 5.0 x R_S until 5.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": 0.0,
+    "azimuth_deg": null,
+    "directions_deg": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "points": [
+      {
+        "point": "grid_45_105",
+        "lat_deg": 45.0,
+        "lon_deg": 105.0,
+        "R_ref_GV": 5.77
+      },
+      {
+        "point": "grid_45_120",
+        "lat_deg": 45.0,
+        "lon_deg": 120.0,
+        "R_ref_GV": 6.03
+      },
+      {
+        "point": "grid_45_135",
+        "lat_deg": 45.0,
+        "lon_deg": 135.0,
+        "R_ref_GV": 6.3
+      },
+      {
+        "point": "grid_45_150",
+        "lat_deg": 45.0,
+        "lon_deg": 150.0,
+        "R_ref_GV": 6.35
+      },
+      {
+        "point": "grid_45_165",
+        "lat_deg": 45.0,
+        "lon_deg": 165.0,
+        "R_ref_GV": 5.96
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "tmp/night9/t1a_mid_rest.csv": "5648fc83e8033922136858985e692c261f616d6926e9547f3263df50a3fbbcd1",
+    "refs/igrf12/igrf12coeffs.txt": "a0eaf7451641b4423ab21cd3128a52787e3748c7971d9d11dd45c259c63bedce"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 5274.348205367,
+  "peak_rss_MB": 111.6640625,
+  "peak_rss_children_MB": 107.41796875,
+  "status": "ok",
+  "notes": ""
+}

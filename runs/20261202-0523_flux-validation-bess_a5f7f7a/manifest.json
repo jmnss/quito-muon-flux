@@ -1,0 +1,157 @@
+{
+  "run_id": "20261202-0523_flux-validation-bess_a5f7f7a",
+  "git_commit": "a5f7f7aff4184cc9327e4ffe28d2f0a7fa134864",
+  "git_dirty": true,
+  "git_at_end": {
+    "commit": "1fa8595e2326a864e0c9dc52aacd5efff2cd6c90",
+    "dirty": true
+  },
+  "branch": "night/2026-12-01",
+  "command": ".venv/bin/python scripts/flux_validation.py",
+  "config": {
+    "gate": "config/gate_phase3_bess.yaml",
+    "only_baseline": false,
+    "topic": "flux-validation-bess",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "gate": {
+      "references": {
+        "norikura": {
+          "file": "refs_pending/sanuki2002_norikura_table1.csv",
+          "sha256": "2dd4813bd0a2adc1e8a76c69c72b3ed33dff3d21821e83f76df1523a1e52e34d",
+          "depth_gcm2": 742.4,
+          "cutoff_GV": 11.2,
+          "time_interval": [
+            199909,
+            199910
+          ]
+        },
+        "tsukuba": {
+          "file": "refs_pending/motoki2003_tsukuba_table1.csv",
+          "sha256": "a9fd62c15dcf576477b4ca5b9e452bafc2a1e139de2d4cda8998f8cfd5610961",
+          "depth_gcm2": 1030.0,
+          "cutoff_GV": 11.4,
+          "time_interval": [
+            199512,
+            199601
+          ]
+        }
+      },
+      "quantity": "mu+ plus mu- vertical differential momentum flux, MCEq averaged over each BESS momentum bin (log-log interpolation)",
+      "momentum_min_GeVc": 1.0,
+      "tolerance_rel": 0.2,
+      "pass_rule": "all_bins_both_sites",
+      "baseline_model": {
+        "interaction_model": "SIBYLL23D",
+        "primary": "GlobalSplineFit 2026.1, time-resolved solar modulation, sharp cutoff (cutoff_width 0)",
+        "density": "CORSIKA BK_USStd",
+        "theta_deg": 0.0
+      }
+    },
+    "variants": [
+      {
+        "name": "baseline",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "no_cutoff",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": false
+      },
+      {
+        "name": "H3a",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "H3a",
+        "modulation": null,
+        "cutoff": true
+      },
+      {
+        "name": "GSF_SC24avg",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "SC24",
+        "cutoff": true
+      },
+      {
+        "name": "int_DPMJETIII193",
+        "matrices": "{'interaction_model': 'DPMJETIII193', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "int_EPOSLHC",
+        "matrices": "{'interaction_model': 'EPOSLHC', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "int_QGSJETII04",
+        "matrices": "{'interaction_model': 'QGSJETII04', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "int_SIBYLL23E",
+        "matrices": "{'interaction_model': 'SIBYLL23E', 'density': ('CORSIKA', ('BK_USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "atm_USStd",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': ('CORSIKA', ('USStd', None))}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      },
+      {
+        "name": "atm_MSIS00",
+        "matrices": "{'interaction_model': 'SIBYLL23D', 'density': 'MSIS00'}",
+        "primary": "GSF2026.1",
+        "modulation": "month",
+        "cutoff": true
+      }
+    ],
+    "flux": "vertical (theta 0) mu+ + mu-, dN/dp converted from MCEq dN/dEk (p/E)",
+    "bin_average": "log-log interpolation on the MCEq grid"
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "config/gate_phase3_bess.yaml": "9918f6bac1a44ee0eda58fff492c777b70e8936b3f56da51a7287c4673528d86",
+    "refs_pending/sanuki2002_norikura_table1.csv": "2dd4813bd0a2adc1e8a76c69c72b3ed33dff3d21821e83f76df1523a1e52e34d",
+    "refs_pending/motoki2003_tsukuba_table1.csv": "a9fd62c15dcf576477b4ca5b9e452bafc2a1e139de2d4cda8998f8cfd5610961"
+  },
+  "outputs": [
+    "validation.csv",
+    "spectra.csv",
+    "summary.md",
+    "gate.json"
+  ],
+  "wall_time_s": 1038.4331766639953,
+  "peak_rss_MB": 3303.51171875,
+  "peak_rss_children_MB": 48.76171875,
+  "status": "ok",
+  "notes": ""
+}

@@ -1,0 +1,174 @@
+{
+  "run_id": "20261208-0229_conv-stop5-maxstep0.05-igrf-usfq_6cf97b1",
+  "git_commit": "6cf97b187ac402b786e059c18f27437dd088decb",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/directions.csv",
+    "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/manifest.json",
+    "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/summary.md",
+    "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/directions.csv",
+    "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/manifest.json",
+    "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/summary.md",
+    "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/cutoffs.csv",
+    "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/manifest.json",
+    "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z45_A180_2027.0.csv",
+    "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A0_2027.0.csv",
+    "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A180_2027.0.csv",
+    "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/directions.csv",
+    "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/manifest.json",
+    "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/summary.md",
+    "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/directions.csv",
+    "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/manifest.json",
+    "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/summary.md",
+    "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/cutoffs.csv",
+    "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/manifest.json",
+    "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z45_A180_2027.0.csv",
+    "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A0_2027.0.csv",
+    "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A180_2027.0.csv",
+    "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/directions.csv",
+    "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/manifest.json",
+    "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/summary.md",
+    "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/directions.csv",
+    "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/manifest.json",
+    "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/summary.md"
+  ],
+  "git_at_end": {
+    "commit": "6cf97b187ac402b786e059c18f27437dd088decb",
+    "dirty": true,
+    "dirty_files": [
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/directions.csv",
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/manifest.json",
+      "runs/20261208-0130_flux-dir-stop5-dip-SIBYLL23D-GSF2026.1_b205627/summary.md",
+      "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/directions.csv",
+      "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/manifest.json",
+      "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/summary.md",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/cutoffs.csv",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/manifest.json",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z45_A180_2027.0.csv",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A0_2027.0.csv",
+      "runs/20261208-0148_conv-stop5-dR0.02-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A180_2027.0.csv",
+      "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/directions.csv",
+      "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/manifest.json",
+      "runs/20261208-0152_flux-dir-stop5-dip-EPOSLHC-GSF2026.1_6cf97b1/summary.md",
+      "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/directions.csv",
+      "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/manifest.json",
+      "runs/20261208-0152_flux-dir-stop5-igrf-EPOSLHC-GSF2026.1_6cf97b1/summary.md",
+      "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/cutoffs.csv",
+      "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/manifest.json",
+      "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z45_A180_2027.0.csv",
+      "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A0_2027.0.csv",
+      "runs/20261208-0200_conv-stop5-dR0.01-igrf-usfq_6cf97b1/scans/usfq_cumbaya_Z60_A180_2027.0.csv",
+      "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/directions.csv",
+      "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/manifest.json",
+      "runs/20261208-0205_flux-dir-stop5-dip-QGSJETII04-GSF2026.1_6cf97b1/summary.md",
+      "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/directions.csv",
+      "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/manifest.json",
+      "runs/20261208-0205_flux-dir-stop5-igrf-QGSJETII04-GSF2026.1_6cf97b1/summary.md"
+    ]
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/cutoff_points.py --sites usfq_cumbaya --epochs 2027.0 --start-factor 2.0 --strict-start-margin --n-workers 5 --directions 60/180 60/165 --dR 0.05 --max-step 0.05 --topic conv-stop5-maxstep0.05-igrf-usfq",
+  "config": {
+    "sites": [
+      "usfq_cumbaya"
+    ],
+    "grid": null,
+    "grid_lats": null,
+    "epochs": [
+      2027.0
+    ],
+    "coeffs": null,
+    "start_alt_km": 20.0,
+    "crash_alt_km": 20.0,
+    "start_factor": 2.0,
+    "start_radius_km": null,
+    "directions": [
+      "60/180",
+      "60/165"
+    ],
+    "dR": 0.05,
+    "forbidden_run": 5.0,
+    "strict_start_margin": true,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "max_step": 0.05,
+    "external": "none",
+    "internal": "igrf",
+    "max_degree": null,
+    "earth": "ellipsoid",
+    "kp": null,
+    "utc": null,
+    "n_workers": 5,
+    "topic": "conv-stop5-maxstep0.05-igrf-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "field_model": "IGRF (IGRF14.shc), internal field only",
+    "max_degree": 13,
+    "field_epoch": [
+      2027.0
+    ],
+    "external_kp": null,
+    "external_utc": null,
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.05,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 2.0 x R_S until 5.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": null,
+    "azimuth_deg": null,
+    "directions_deg": [
+      [
+        60.0,
+        180.0
+      ],
+      [
+        60.0,
+        165.0
+      ]
+    ],
+    "points": [
+      {
+        "point": "usfq_cumbaya",
+        "lat_deg": -0.1981981981981982,
+        "lon_deg": -78.4329078863361,
+        "R_ref_GV": null
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5",
+    ".venv/lib/python3.13/site-packages/ppigrf/IGRF14.shc": "717f6dce821a8f2bfcc6a77f79cc227ba91f61aeb458d5433e8c72450d48f8e0"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 255.51203108602203,
+  "peak_rss_MB": 111.03515625,
+  "peak_rss_children_MB": 107.515625,
+  "status": "ok",
+  "notes": ""
+}

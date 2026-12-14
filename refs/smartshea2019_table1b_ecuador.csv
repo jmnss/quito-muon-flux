@@ -1,0 +1,14 @@
+# SmartShea2019 (PoS(ICRC2019)1154), Table 1B, printed p. 6: "2015 World Grid of Geomagnetic Cutoff Righties" [sic]
+# Effective vertical cutoff rigidity, GV; IGRF-12, epoch 2015; start 20 km above the reference ellipsoid (p. 2).
+# Read as image (table is raster); transcribed 2026-11-30, re-verified at 300 dpi by Claude (verification delegated by JMN 2026-11-30).
+# Longitudes are geographic EAST (270 E = 90 W). Read-only: never edit to make a test pass.
+lat_deg,lon_E_deg,R_C_GV
+5,270,12.12
+5,285,12.57
+5,300,13.13
+0,270,12.43
+0,285,12.65
+0,300,12.95
+-5,270,12.52
+-5,285,12.53
+-5,300,12.57

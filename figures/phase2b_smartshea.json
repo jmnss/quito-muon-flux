@@ -1,0 +1,9 @@
+{
+  "run_id": "20261201-0105_phase2b-smartshea_c9523c4",
+  "git_commit": "8fadd11370baf4c81c811eb0fb392bdbad5ba2a0",
+  "git_dirty": true,
+  "script": "scripts/fig_phase2.py",
+  "data_files": [
+    "runs/20261201-0105_phase2b-smartshea_c9523c4/cutoffs.csv"
+  ]
+}

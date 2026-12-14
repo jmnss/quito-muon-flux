@@ -1,0 +1,81 @@
+{
+  "run_id": "20261209-1218_bending-path-weights-usfq_ff64761",
+  "git_commit": "ff64761834c908624e710fd5b88478d5622ac299",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "runs/20261209-1159_phase2b-t1a_mid-rest-stop5_764ac76/cutoffs.csv",
+    "runs/20261209-1159_phase2b-t1a_mid-rest-stop5_764ac76/scans/grid_45_105_2015.0.csv"
+  ],
+  "git_at_end": {
+    "commit": "ff64761834c908624e710fd5b88478d5622ac299",
+    "dirty": true,
+    "dirty_files": [
+      "runs/20261209-1159_phase2b-t1a_mid-rest-stop5_764ac76/cutoffs.csv",
+      "runs/20261209-1159_phase2b-t1a_mid-rest-stop5_764ac76/scans/grid_45_105_2015.0.csv"
+    ]
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/bending_path_weights.py",
+  "config": {
+    "zenith": [
+      30.0,
+      45.0,
+      60.0
+    ],
+    "h_prod_km": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "p_ground": [
+      1.0,
+      2.0,
+      5.0
+    ],
+    "site": "usfq_cumbaya",
+    "topic": "bending-path-weights-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "model": {
+      "interaction_model": "SIBYLL23D",
+      "primary": "GSF2026.1",
+      "time_interval": null,
+      "density": [
+        "CORSIKA",
+        [
+          "BK_USStd",
+          null
+        ]
+      ],
+      "theta_deg": 0.0
+    },
+    "site": "usfq_cumbaya",
+    "definitions": "this script's docstring",
+    "atmosphere": "MCEq density model (flat, Z <= 60 deg)"
+  },
+  "seed": null,
+  "inputs_sha256": {},
+  "outputs": [
+    "weights.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 51.23294795399988,
+  "peak_rss_MB": 1227.32421875,
+  "peak_rss_children_MB": 1227.32421875,
+  "status": "ok",
+  "notes": "Audit 2026-12-09 R1-G1; LOG.md 2026-12-09."
+}

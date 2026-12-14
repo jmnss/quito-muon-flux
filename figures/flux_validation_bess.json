@@ -1,0 +1,9 @@
+{
+  "run_id": "20261202-0441_flux-validation-bess_3bfbc8b",
+  "git_commit": "2ef420cd16b3ff0f156a070e02bf540bfb2b3d90",
+  "git_dirty": true,
+  "script": "scripts/fig_phase3.py",
+  "data_files": [
+    "runs/20261202-0441_flux-validation-bess_3bfbc8b/validation.csv"
+  ]
+}

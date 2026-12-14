@@ -1,0 +1,97 @@
+{
+  "run_id": "20261213-1739_muon-bending-usfq_33dbcdb",
+  "git_commit": "33dbcdbf018cc63eca95fb00e7cacfd199b9833c",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "HANDOFF.md",
+    "literature/downloaded/PAPERS_TO_REQUEST.txt",
+    "scripts/bending_path_weights.py",
+    "scripts/muon_bending_estimate.py",
+    "src/flux/bending.py",
+    "tests/test_bending.py"
+  ],
+  "git_at_end": {
+    "commit": "33dbcdbf018cc63eca95fb00e7cacfd199b9833c",
+    "dirty": true,
+    "dirty_files": [
+      "HANDOFF.md",
+      "literature/downloaded/PAPERS_TO_REQUEST.txt",
+      "scripts/bending_path_weights.py",
+      "scripts/muon_bending_estimate.py",
+      "src/flux/bending.py",
+      "tests/test_bending.py"
+    ]
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/muon_bending_estimate.py --flux-run runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627 --weights-run runs/20261209-1218_bending-path-weights-usfq_ff64761",
+  "config": {
+    "flux_run": "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627",
+    "zenith": [
+      30.0,
+      45.0,
+      60.0
+    ],
+    "h_prod_km": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "p_min": 1.0,
+    "weights_run": "runs/20261209-1218_bending-path-weights-usfq_ff64761",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "topic": "muon-bending-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "model": {
+      "interaction_model": "SIBYLL23D",
+      "primary": "GSF2026.1",
+      "time_interval": null,
+      "density": [
+        "CORSIKA",
+        [
+          "BK_USStd",
+          null
+        ]
+      ],
+      "theta_deg": 0.0
+    },
+    "B_enu_T": [
+      -2.3744345551529616e-06,
+      2.6361802102053685e-05,
+      -9.551399614762426e-06
+    ],
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "definitions": "src/flux/bending.py docstring; estimator = linear_shift_pct (first order, central slope)",
+    "not_modelled": "multiple scattering, production-altitude distribution, field variation, Earth curvature, zenith change along the path (upper estimate for the transport part)"
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261208-0130_flux-dir-stop5-igrf-SIBYLL23D-GSF2026.1_b205627/directions.csv": "90711f2b03ee0ff2087d6d7f5167927ab61f86e5887f0f319bf95871e98f63c2",
+    "runs/20261209-1218_bending-path-weights-usfq_ff64761/weights.csv": "2b47fc389ceb65bcdd127668a1cc92b3bcbf7ad634c9d663a5f02a6e89c3bea6"
+  },
+  "outputs": [
+    "bending.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 59.52141394599994,
+  "peak_rss_MB": 1276.203125,
+  "peak_rss_children_MB": 1276.203125,
+  "status": "ok",
+  "notes": "T18 estimate; docs/NOTES.md 2026-12-09."
+}

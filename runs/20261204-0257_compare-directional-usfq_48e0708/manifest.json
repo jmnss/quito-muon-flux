@@ -1,0 +1,60 @@
+{
+  "run_id": "20261204-0257_compare-directional-usfq_48e0708",
+  "git_commit": "48e07083bd30560654364d9a5ea780a4a2d7f0af",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "48e07083bd30560654364d9a5ea780a4a2d7f0af",
+    "dirty": false
+  },
+  "branch": "night/2026-12-04",
+  "command": ".venv/bin/python scripts/compare_directional.py --dipole runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv --flux-dipole runs/20261204-0246_flux-directions-dipole_7a14e07/directions.csv --otso-compare runs/20261203-2224_otso-directional-usfq_c7ae116/compare.csv",
+  "config": {
+    "igrf": "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv",
+    "dipole": "runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv",
+    "stormer": "runs/20261203-2032_feasibility-ew_c438571/stormer_vs_igrf.csv",
+    "flux_igrf": "runs/20261202-1045_flux-directions_ed16d22/directions.csv",
+    "flux_dipole": "runs/20261204-0246_flux-directions-dipole_7a14e07/directions.csv",
+    "otso_compare": "runs/20261203-2224_otso-directional-usfq_c7ae116/compare.csv",
+    "expected": 33,
+    "topic": "compare-directional-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "definitions": "see module docstring",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv": "d5e4a18c138e8221d2c48ecf797c80617dc1adc361ce55b532865c272b7c59a4",
+    "runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv": "43940e3ce15aefe7de3b47cd2e5e4dcda77898475ad3a6913f6aa539b20690f8",
+    "runs/20261203-2032_feasibility-ew_c438571/stormer_vs_igrf.csv": "25a752a5580b826fb29dcb2bcac5f4e779067d61c46e4f494be5e38d489b7fbd",
+    "runs/20261203-2224_otso-directional-usfq_c7ae116/compare.csv": "2d34b0502da0ac1fd103c74719a997b17ec94d04d0b71ae72846f664b0079bc3",
+    "runs/20261202-1045_flux-directions_ed16d22/directions.csv": "536dfc8f27f12410f912bf134a94fcf00085403043e0d9bcef311951d2449cfa",
+    "runs/20261204-0246_flux-directions-dipole_7a14e07/directions.csv": "15edd03bf9ed951045f639c3f5e46294b07c21b43511bb38b48f754c629def14"
+  },
+  "outputs": [
+    "field_vs_method.csv",
+    "summary.md",
+    "muon_asymmetry.csv"
+  ],
+  "wall_time_s": 0.1735267720068805,
+  "peak_rss_MB": 21.734375,
+  "peak_rss_children_MB": 21.734375,
+  "status": "ok",
+  "notes": "Post-processing of existing runs."
+}

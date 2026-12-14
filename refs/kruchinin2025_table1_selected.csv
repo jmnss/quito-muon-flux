@@ -1,0 +1,11 @@
+# Kruchinin2025 (Solar-Terrestrial Physics 11(2):119-124, doi:10.12737/stp-112202512), Table 1, pp. 120-121:
+# "Geomagnetic cutoff rigidities in 2025 calculated for stations' coordinates and altitude"; column "Reff, GV, GT, IGRF-14".
+# Effective vertical cutoff, IGRF-14, epoch 2025; back-tracing at 20 km for the vertical direction (p. 120). Values copied from the
+# extracted text (literature/text/Kruchinin2025_STP.txt lines 154, 164, 179, 186), checked with grep on 2026-11-30.
+# Selection: low/mid-latitude stations (comparison, NOT a validation gate: their integrator is Boris, escape at 30 Earth radii).
+# Read-only: never edit to make a test pass.
+lat_deg,lon_E_deg,R_C_GV,station
+18.59,98.49,16.70,PSNM
+19.33,-99.18,7.40,MXCO
+-19.2,17.58,9.38,TSMB
+36.24,127.22,11.45,DJON

@@ -1,0 +1,52 @@
+{
+  "run_id": "20261205-0211_abstract-checks-usfq_9f0f0af",
+  "git_commit": "9f0f0afe6f38ecc155b55699f80600d5caf440fe",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "9f0f0afe6f38ecc155b55699f80600d5caf440fe",
+    "dirty": false
+  },
+  "branch": "cosmicwatch-2026-12-04",
+  "command": ".venv/bin/python scripts/abstract_checks.py",
+  "config": {
+    "fine_run": "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b",
+    "topic": "abstract-checks-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "definitions": "see module docstring",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_igrf_ours_dR0.01.csv": "f67b73795ad1f444af5364d4ccd0e219f17484a6e0361ee02c44acb73b12d171",
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_dipole_ours_dR0.01.csv": "626383a6a61f56e69afd400ab1c7980f2956b7709ff8769fb6c754f26377b72d",
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/compare.csv": "aaebff0fe0230d697591684868ac63ae563b030cfd030d1f4b1b2563f38beb5f",
+    "runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv": "43940e3ce15aefe7de3b47cd2e5e4dcda77898475ad3a6913f6aa539b20690f8"
+  },
+  "outputs": [
+    "field_effect_fine.csv",
+    "code_to_code.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 0.14739187603117898,
+  "peak_rss_MB": 21.5859375,
+  "peak_rss_children_MB": 21.5859375,
+  "status": "ok",
+  "notes": "Post-processing for the abstract review (T3, T4)."
+}

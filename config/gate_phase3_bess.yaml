@@ -1,0 +1,24 @@
+# Phase 3 gate (MCEq vs measured vertical muon spectra), fixed 2026-12-02 BEFORE any MCEq-vs-BESS comparison was computed.
+# Delegated decision (docs/NOTES.md, "Fase 3: decisiones delegadas"). Never edit to make the gate pass.
+references:
+  norikura:
+    file: refs_pending/sanuki2002_norikura_table1.csv     # Sanuki2002 v3 Table 1; 2770 m, 742.4 g/cm2, R_C 11.2 GV, Sep 1999
+    sha256: 2dd4813bd0a2adc1e8a76c69c72b3ed33dff3d21821e83f76df1523a1e52e34d
+    depth_gcm2: 742.4
+    cutoff_GV: 11.2
+    time_interval: [199909, 199910]   # GSF: start inclusive, end exclusive (month of the measurement)
+  tsukuba:
+    file: refs_pending/motoki2003_tsukuba_table1.csv      # Motoki2003 Table 1; 30 m, 1030 g/cm2, R_C 11.4 GV, Dec 1995
+    sha256: a9fd62c15dcf576477b4ca5b9e452bafc2a1e139de2d4cda8998f8cfd5610961
+    depth_gcm2: 1030.0
+    cutoff_GV: 11.4
+    time_interval: [199512, 199601]
+quantity: mu+ plus mu- vertical differential momentum flux, MCEq averaged over each BESS momentum bin (log-log interpolation)
+momentum_min_GeVc: 1.0          # bins with p_lo >= 1.0 GeV/c enter the gate (1D cascade and energy-loss limits below; Sanuki2002 p. 8 also sees deviations below 1 GeV/c)
+tolerance_rel: 0.20             # |MCEq/BESS - 1| <= 0.20 in every gated bin
+pass_rule: all_bins_both_sites
+baseline_model:
+  interaction_model: SIBYLL23D
+  primary: GlobalSplineFit 2026.1, time-resolved solar modulation, sharp cutoff (cutoff_width 0)
+  density: CORSIKA BK_USStd
+  theta_deg: 0.0

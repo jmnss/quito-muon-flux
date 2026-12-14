@@ -1,0 +1,10 @@
+{
+  "run_id": "20261208-0243_model-spread-asym-usfq-stop5_0fc203a",
+  "git_commit": "0eb2876b7925a6a1225d819f4d46bb6e783373f2",
+  "git_dirty": false,
+  "script": "scripts/fig_directional.py",
+  "data_files": [
+    "runs/20261208-0243_compare-directional-usfq-stop5_0fc203a/muon_asymmetry.csv",
+    "runs/20261208-0243_model-spread-asym-usfq-stop5_0fc203a/asymmetry_by_model.csv"
+  ]
+}

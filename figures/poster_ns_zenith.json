@@ -1,0 +1,13 @@
+{
+  "run_id": "20261204-0212_otso-skymap-fine-usfq_a09ed8b",
+  "git_commit": "eff9f1142d496dcfcb3af5df4ab79af0ab877ac3",
+  "git_dirty": false,
+  "script": "scripts/fig_poster.py",
+  "data_files": [
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_igrf_ours_dR0.01.csv",
+    "runs/20261204-0212_otso-skymap-fine-usfq_a09ed8b/otso_skymap_dipole_ours_dR0.01.csv",
+    "runs/20261207-1717_cutoff-directions-usfq-stop5_16cc7d3/cutoffs.csv",
+    "runs/20261207-1843_cutoff-directions-dipole-usfq-stop5_66278f0/cutoffs.csv",
+    "runs/20261203-2032_feasibility-ew_c438571/stormer_vs_igrf.csv"
+  ]
+}

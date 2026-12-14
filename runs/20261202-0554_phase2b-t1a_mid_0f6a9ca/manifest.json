@@ -1,0 +1,231 @@
+{
+  "run_id": "20261202-0554_phase2b-t1a_mid_0f6a9ca",
+  "git_commit": "0f6a9ca73be0039cedca4a10ed7cdbb80ae9939c",
+  "git_dirty": true,
+  "git_at_end": {
+    "commit": "181c951935d6cb35fba055a77c70e37a13c32756",
+    "dirty": false
+  },
+  "branch": "night/2026-12-01",
+  "command": ".venv/bin/python scripts/cutoff_points.py --grid tmp/day2/t1a_mid.csv --coeffs refs/igrf12/igrf12coeffs.txt --epochs 2015.0 --topic phase2b-t1a_mid --n-workers 7 --start-factor 5",
+  "config": {
+    "sites": null,
+    "grid": "tmp/day2/t1a_mid.csv",
+    "epochs": [
+      2015.0
+    ],
+    "coeffs": "refs/igrf12/igrf12coeffs.txt",
+    "start_alt_km": 20.0,
+    "crash_alt_km": 20.0,
+    "start_factor": 5.0,
+    "directions": null,
+    "dR": 0.01,
+    "forbidden_run": 1.0,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "max_step": 0.05,
+    "n_workers": 7,
+    "topic": "phase2b-t1a_mid",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "field_model": "IGRF (igrf12coeffs.txt), internal field only",
+    "field_epoch": [
+      2015.0
+    ],
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.01,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 5.0 x R_S until 1.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": 0.0,
+    "azimuth_deg": null,
+    "directions_deg": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "points": [
+      {
+        "point": "grid_50_0",
+        "lat_deg": 50.0,
+        "lon_deg": 0.0,
+        "R_ref_GV": 3.4
+      },
+      {
+        "point": "grid_50_15",
+        "lat_deg": 50.0,
+        "lon_deg": 15.0,
+        "R_ref_GV": 3.49
+      },
+      {
+        "point": "grid_50_30",
+        "lat_deg": 50.0,
+        "lon_deg": 30.0,
+        "R_ref_GV": 3.49
+      },
+      {
+        "point": "grid_50_45",
+        "lat_deg": 50.0,
+        "lon_deg": 45.0,
+        "R_ref_GV": 3.53
+      },
+      {
+        "point": "grid_50_60",
+        "lat_deg": 50.0,
+        "lon_deg": 60.0,
+        "R_ref_GV": 3.58
+      },
+      {
+        "point": "grid_50_75",
+        "lat_deg": 50.0,
+        "lon_deg": 75.0,
+        "R_ref_GV": 3.69
+      },
+      {
+        "point": "grid_50_90",
+        "lat_deg": 50.0,
+        "lon_deg": 90.0,
+        "R_ref_GV": 3.81
+      },
+      {
+        "point": "grid_50_105",
+        "lat_deg": 50.0,
+        "lon_deg": 105.0,
+        "R_ref_GV": 4.05
+      },
+      {
+        "point": "grid_50_120",
+        "lat_deg": 50.0,
+        "lon_deg": 120.0,
+        "R_ref_GV": 4.3
+      },
+      {
+        "point": "grid_50_135",
+        "lat_deg": 50.0,
+        "lon_deg": 135.0,
+        "R_ref_GV": 4.61
+      },
+      {
+        "point": "grid_50_150",
+        "lat_deg": 50.0,
+        "lon_deg": 150.0,
+        "R_ref_GV": 4.72
+      },
+      {
+        "point": "grid_50_165",
+        "lat_deg": 50.0,
+        "lon_deg": 165.0,
+        "R_ref_GV": 4.54
+      },
+      {
+        "point": "grid_45_0",
+        "lat_deg": 45.0,
+        "lon_deg": 0.0,
+        "R_ref_GV": 4.98
+      },
+      {
+        "point": "grid_45_15",
+        "lat_deg": 45.0,
+        "lon_deg": 15.0,
+        "R_ref_GV": 5.09
+      },
+      {
+        "point": "grid_45_30",
+        "lat_deg": 45.0,
+        "lon_deg": 30.0,
+        "R_ref_GV": 5.07
+      },
+      {
+        "point": "grid_45_45",
+        "lat_deg": 45.0,
+        "lon_deg": 45.0,
+        "R_ref_GV": 5.12
+      },
+      {
+        "point": "grid_45_60",
+        "lat_deg": 45.0,
+        "lon_deg": 60.0,
+        "R_ref_GV": 5.25
+      },
+      {
+        "point": "grid_45_75",
+        "lat_deg": 45.0,
+        "lon_deg": 75.0,
+        "R_ref_GV": 5.39
+      },
+      {
+        "point": "grid_45_90",
+        "lat_deg": 45.0,
+        "lon_deg": 90.0,
+        "R_ref_GV": 5.53
+      },
+      {
+        "point": "grid_45_105",
+        "lat_deg": 45.0,
+        "lon_deg": 105.0,
+        "R_ref_GV": 5.77
+      },
+      {
+        "point": "grid_45_120",
+        "lat_deg": 45.0,
+        "lon_deg": 120.0,
+        "R_ref_GV": 6.03
+      },
+      {
+        "point": "grid_45_135",
+        "lat_deg": 45.0,
+        "lon_deg": 135.0,
+        "R_ref_GV": 6.3
+      },
+      {
+        "point": "grid_45_150",
+        "lat_deg": 45.0,
+        "lon_deg": 150.0,
+        "R_ref_GV": 6.35
+      },
+      {
+        "point": "grid_45_165",
+        "lat_deg": 45.0,
+        "lon_deg": 165.0,
+        "R_ref_GV": 5.96
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "tmp/day2/t1a_mid.csv": "7b85c5846af48614aa6bb452d70d05b90be4966bd5ec2955a84cd00172b1dfbe",
+    "refs/igrf12/igrf12coeffs.txt": "a0eaf7451641b4423ab21cd3128a52787e3748c7971d9d11dd45c259c63bedce"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 11671.955296019005,
+  "peak_rss_MB": 111.1484375,
+  "peak_rss_children_MB": 107.07421875,
+  "status": "ok",
+  "notes": ""
+}

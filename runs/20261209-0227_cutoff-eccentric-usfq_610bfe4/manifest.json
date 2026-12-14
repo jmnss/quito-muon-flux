@@ -1,0 +1,145 @@
+{
+  "run_id": "20261209-0227_cutoff-eccentric-usfq_610bfe4",
+  "git_commit": "610bfe4cf4629763a0bff4d37c858ab2892ef1db",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "55d74e0ce876a2c2a039581f2228ee51a2a69b37",
+    "dirty": false
+  },
+  "branch": "night/2026-12-09",
+  "command": ".venv/bin/python scripts/cutoff_points.py --sites usfq_cumbaya --epochs 2027.0 --directions 60/0 60/180 45/0 45/180 30/0 30/180 0/0 --dR 0.05 --start-factor 3.5 --n-workers 6 --internal eccentric --topic cutoff-eccentric-usfq --runs-dir runs",
+  "config": {
+    "sites": [
+      "usfq_cumbaya"
+    ],
+    "grid": null,
+    "grid_lats": null,
+    "epochs": [
+      2027.0
+    ],
+    "coeffs": null,
+    "start_alt_km": 20.0,
+    "crash_alt_km": 20.0,
+    "start_factor": 3.5,
+    "start_radius_km": null,
+    "directions": [
+      "60/0",
+      "60/180",
+      "45/0",
+      "45/180",
+      "30/0",
+      "30/180",
+      "0/0"
+    ],
+    "dR": 0.05,
+    "forbidden_run": 5.0,
+    "strict_start_margin": false,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "max_step": 0.05,
+    "external": "none",
+    "internal": "eccentric",
+    "max_degree": null,
+    "earth": "ellipsoid",
+    "kp": null,
+    "utc": null,
+    "n_workers": 6,
+    "topic": "cutoff-eccentric-usfq",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "field_model": "Schmidt eccentric dipole of IGRF (IGRF14.shc) at the epoch (LaundalRichmond2017 eqs 23-32; first eight Gauss coefficients), internal field only",
+    "max_degree": 2,
+    "eccentric_offset_km": [
+      -395.7417772784543,
+      399.800820341568,
+      236.40782350408057
+    ],
+    "field_epoch": [
+      2027.0
+    ],
+    "external_kp": null,
+    "external_utc": null,
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.05,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 3.5 x R_S until 5.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": null,
+    "azimuth_deg": null,
+    "directions_deg": [
+      [
+        60.0,
+        0.0
+      ],
+      [
+        60.0,
+        180.0
+      ],
+      [
+        45.0,
+        0.0
+      ],
+      [
+        45.0,
+        180.0
+      ],
+      [
+        30.0,
+        0.0
+      ],
+      [
+        30.0,
+        180.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "points": [
+      {
+        "point": "usfq_cumbaya",
+        "lat_deg": -0.1981981981981982,
+        "lon_deg": -78.4329078863361,
+        "R_ref_GV": null
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "tmp/wt9/config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5",
+    ".venv/lib/python3.13/site-packages/ppigrf/IGRF14.shc": "717f6dce821a8f2bfcc6a77f79cc227ba91f61aeb458d5433e8c72450d48f8e0"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 1071.7748827990144,
+  "peak_rss_MB": 111.140625,
+  "peak_rss_children_MB": 107.515625,
+  "status": "ok",
+  "notes": ""
+}

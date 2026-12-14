@@ -1,0 +1,20 @@
+# Smart, Shea & Fluckiger (1999), Proc. 26th ICRC (Salt Lake City), paper SH 3.6.28, Table 1 (Kp = 0), and
+# Smart, Shea, Fluckiger, Tylka & Boberg (1999), Proc. 26th ICRC, paper SH 3.6.29, Table 1 (Kp = 5; plain T89, Boberg extension only above Kp 5).
+# "Effective Vertical Cutoff Rigidities in GV at 450 km (Epoch 1995; Kp = ...)"; IGRF 1995 (Sabaka et al. 1997) + Tsyganenko (1989);
+# start r = 6821.2 km, vertical = radial; forbidden below 20 km above the reference ellipsoid; 0.01 GV in the penumbra;
+# "for an internal magnetic field epoch of 1 January 1995, are the average of cutoff calculations for 00, 06, 12 and 18 UT".
+# Values copied from the pdftotext extraction (literature/text/, rows 5, 0, -5 of each Table 1, columns 270 and 300),
+# checked by Claude with grep 2026-12-03. Not checked by JMN against the PDF. Columns: Andean sector only (270 and 300 deg E).
+lat_deg,lon_E_deg,kp,R_C_GV
+5,270,0,10.48
+0,270,0,10.93
+-5,270,0,11.25
+5,300,0,11.08
+0,300,0,11.23
+-5,300,0,11.20
+5,270,5,10.36
+0,270,5,10.83
+-5,270,5,11.13
+5,300,5,10.99
+0,300,5,11.12
+-5,300,5,11.11

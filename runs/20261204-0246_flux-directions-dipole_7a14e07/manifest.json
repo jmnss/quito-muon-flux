@@ -1,0 +1,196 @@
+{
+  "run_id": "20261204-0246_flux-directions-dipole_7a14e07",
+  "git_commit": "7a14e07015f66e08b2281b76680844683c88527e",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "62dd50d57abb55a9764fe15e07862ac6d6abf3f1",
+    "dirty": false
+  },
+  "branch": "night/2026-12-04",
+  "command": ".venv/bin/python scripts/flux_directions.py --cutoffs runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv --topic flux-directions-dipole",
+  "config": {
+    "cutoffs": "runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "topic": "flux-directions-dipole",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "baseline": {
+      "interaction_model": "SIBYLL23D",
+      "primary": "GSF2026.1",
+      "time_interval": null,
+      "density": [
+        "CORSIKA",
+        [
+          "BK_USStd",
+          null
+        ]
+      ],
+      "theta_deg": 0.0
+    },
+    "note": "theta set per zenith; slant depth X(h, Z)",
+    "directions": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        15.0,
+        0.0
+      ],
+      [
+        15.0,
+        45.0
+      ],
+      [
+        15.0,
+        90.0
+      ],
+      [
+        15.0,
+        135.0
+      ],
+      [
+        15.0,
+        180.0
+      ],
+      [
+        15.0,
+        225.0
+      ],
+      [
+        15.0,
+        270.0
+      ],
+      [
+        15.0,
+        315.0
+      ],
+      [
+        30.0,
+        0.0
+      ],
+      [
+        30.0,
+        45.0
+      ],
+      [
+        30.0,
+        90.0
+      ],
+      [
+        30.0,
+        135.0
+      ],
+      [
+        30.0,
+        180.0
+      ],
+      [
+        30.0,
+        225.0
+      ],
+      [
+        30.0,
+        270.0
+      ],
+      [
+        30.0,
+        315.0
+      ],
+      [
+        45.0,
+        0.0
+      ],
+      [
+        45.0,
+        45.0
+      ],
+      [
+        45.0,
+        90.0
+      ],
+      [
+        45.0,
+        135.0
+      ],
+      [
+        45.0,
+        180.0
+      ],
+      [
+        45.0,
+        225.0
+      ],
+      [
+        45.0,
+        270.0
+      ],
+      [
+        45.0,
+        315.0
+      ],
+      [
+        60.0,
+        0.0
+      ],
+      [
+        60.0,
+        45.0
+      ],
+      [
+        60.0,
+        90.0
+      ],
+      [
+        60.0,
+        135.0
+      ],
+      [
+        60.0,
+        180.0
+      ],
+      [
+        60.0,
+        225.0
+      ],
+      [
+        60.0,
+        270.0
+      ],
+      [
+        60.0,
+        315.0
+      ]
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "runs/20261204-0211_cutoff-directions-dipole-usfq_20d1776/cutoffs.csv": "43940e3ce15aefe7de3b47cd2e5e4dcda77898475ad3a6913f6aa539b20690f8",
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5"
+  },
+  "outputs": [
+    "directions.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 688.4720816970221,
+  "peak_rss_MB": 1221.30078125,
+  "peak_rss_children_MB": 48.63671875,
+  "status": "ok",
+  "notes": ""
+}

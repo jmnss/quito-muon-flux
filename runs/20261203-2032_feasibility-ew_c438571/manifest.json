@@ -1,0 +1,70 @@
+{
+  "run_id": "20261203-2032_feasibility-ew_c438571",
+  "git_commit": "c438571d7952d0813adf68f955d708bfaf833503",
+  "git_dirty": false,
+  "git_at_end": {
+    "commit": "c438571d7952d0813adf68f955d708bfaf833503",
+    "dirty": false
+  },
+  "branch": "decision-2026-12-03",
+  "command": ".venv/bin/python scripts/feasibility_ew.py --directions runs/20261202-1045_flux-directions_ed16d22/directions.csv --cutoffs runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv",
+  "config": {
+    "directions": "runs/20261202-1045_flux-directions_ed16d22/directions.csv",
+    "cutoffs": "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv",
+    "site": "usfq_cumbaya",
+    "epoch": 2027.0,
+    "a_cm": 5.0,
+    "d_cm": [
+      10.0,
+      20.0,
+      30.0
+    ],
+    "zenith": [
+      15.0,
+      30.0,
+      45.0
+    ],
+    "eps": 1.0,
+    "n": 1000000,
+    "seed": 20261203,
+    "topic": "feasibility-ew",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "model": "MCEq map of flux_directions run; cutoff only; no muon bending; geometric acceptance only; St\u00f6rmer centred dipole of IGRF-14",
+    "geomagnetic_lat_deg": 8.88830699801172,
+    "geomagnetic_north_azimuth_deg": 0.8967333189647447,
+    "inclination_deg": 19.84242705190215,
+    "dip_lat_deg": 10.227803950155117,
+    "r_start_a": 1.0042278921149248,
+    "M_GV": 56.730061691252594
+  },
+  "seed": 20261203,
+  "inputs_sha256": {
+    "runs/20261202-1045_flux-directions_ed16d22/directions.csv": "536dfc8f27f12410f912bf134a94fcf00085403043e0d9bcef311951d2449cfa",
+    "runs/20261202-0909_cutoff-directions-usfq_181c951/cutoffs.csv": "d5e4a18c138e8221d2c48ecf797c80617dc1adc361ce55b532865c272b7c59a4"
+  },
+  "outputs": [
+    "telescope.csv",
+    "stormer_vs_igrf.csv",
+    "summary.md"
+  ],
+  "wall_time_s": 7.847762749006506,
+  "peak_rss_MB": 98.6015625,
+  "peak_rss_children_MB": 34.03125,
+  "status": "ok",
+  "notes": "Feasibility estimate for docs/decision.md; not a result."
+}

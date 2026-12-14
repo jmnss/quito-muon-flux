@@ -1,0 +1,268 @@
+{
+  "run_id": "20261207-1717_cutoff-directions-usfq-stop5_16cc7d3",
+  "git_commit": "16cc7d331f38c0aedc914c73fbfb5746c82a99c5",
+  "git_dirty": false,
+  "git_dirty_files": [],
+  "git_at_end": {
+    "commit": "aa3c091c24a6a1576387d0d1ec6175d71002a605",
+    "dirty": false
+  },
+  "branch": "night/2026-12-07",
+  "command": ".venv/bin/python scripts/cutoff_points.py --sites usfq_cumbaya --epochs 2027.0 --directions 0/0 15/0 15/45 15/90 15/135 15/180 15/225 15/270 15/315 30/0 30/45 30/90 30/135 30/180 30/225 30/270 30/315 45/0 45/45 45/90 45/135 45/180 45/225 45/270 45/315 60/0 60/45 60/90 60/135 60/180 60/225 60/270 60/315 --dR 0.05 --start-factor 3.5 --n-workers 7 --topic cutoff-directions-usfq-stop5",
+  "config": {
+    "sites": [
+      "usfq_cumbaya"
+    ],
+    "grid": null,
+    "grid_lats": null,
+    "epochs": [
+      2027.0
+    ],
+    "coeffs": null,
+    "start_alt_km": 20.0,
+    "crash_alt_km": 20.0,
+    "start_factor": 3.5,
+    "start_radius_km": null,
+    "directions": [
+      "0/0",
+      "15/0",
+      "15/45",
+      "15/90",
+      "15/135",
+      "15/180",
+      "15/225",
+      "15/270",
+      "15/315",
+      "30/0",
+      "30/45",
+      "30/90",
+      "30/135",
+      "30/180",
+      "30/225",
+      "30/270",
+      "30/315",
+      "45/0",
+      "45/45",
+      "45/90",
+      "45/135",
+      "45/180",
+      "45/225",
+      "45/270",
+      "45/315",
+      "60/0",
+      "60/45",
+      "60/90",
+      "60/135",
+      "60/180",
+      "60/225",
+      "60/270",
+      "60/315"
+    ],
+    "dR": 0.05,
+    "forbidden_run": 5.0,
+    "strict_start_margin": false,
+    "rtol": 1e-08,
+    "atol": 1e-10,
+    "s_max": 1000.0,
+    "r_escape": 25.0,
+    "max_step": 0.05,
+    "external": "none",
+    "internal": "igrf",
+    "earth": "ellipsoid",
+    "kp": null,
+    "utc": null,
+    "n_workers": 7,
+    "topic": "cutoff-directions-usfq-stop5",
+    "runs_dir": "runs"
+  },
+  "packages": {
+    "python": "3.13.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "ppigrf": "2.1.0",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0",
+    "PyYAML": "6.0.4",
+    "MCEq": "1.4.3",
+    "crflux": "2.3.0",
+    "globalsplinefit": "2.1.0",
+    "h5py": "3.16.0"
+  },
+  "physics": {
+    "field_model": "IGRF (IGRF14.shc), internal field only",
+    "field_epoch": [
+      2027.0
+    ],
+    "external_kp": null,
+    "external_utc": null,
+    "rigidity_range_GV": [
+      null,
+      null
+    ],
+    "rigidity_step_GV": 0.05,
+    "integrator": "scipy solve_ivp DOP853 in arc length",
+    "step_control": "rtol=1e-08, atol=1e-10, max_step=0.05 a",
+    "escape_criterion": "r >= 25.0 a",
+    "forbidden_criterion": "geodetic altitude < 20.0 km after leaving, or s > 1000.0 a",
+    "scan": "descending from 3.5 x R_S until 5.0 GV of forbidden",
+    "start": "20.0 km geodetic above WGS84, ellipsoid normal, proton back-traced",
+    "zenith_deg": null,
+    "azimuth_deg": null,
+    "directions_deg": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        15.0,
+        0.0
+      ],
+      [
+        15.0,
+        45.0
+      ],
+      [
+        15.0,
+        90.0
+      ],
+      [
+        15.0,
+        135.0
+      ],
+      [
+        15.0,
+        180.0
+      ],
+      [
+        15.0,
+        225.0
+      ],
+      [
+        15.0,
+        270.0
+      ],
+      [
+        15.0,
+        315.0
+      ],
+      [
+        30.0,
+        0.0
+      ],
+      [
+        30.0,
+        45.0
+      ],
+      [
+        30.0,
+        90.0
+      ],
+      [
+        30.0,
+        135.0
+      ],
+      [
+        30.0,
+        180.0
+      ],
+      [
+        30.0,
+        225.0
+      ],
+      [
+        30.0,
+        270.0
+      ],
+      [
+        30.0,
+        315.0
+      ],
+      [
+        45.0,
+        0.0
+      ],
+      [
+        45.0,
+        45.0
+      ],
+      [
+        45.0,
+        90.0
+      ],
+      [
+        45.0,
+        135.0
+      ],
+      [
+        45.0,
+        180.0
+      ],
+      [
+        45.0,
+        225.0
+      ],
+      [
+        45.0,
+        270.0
+      ],
+      [
+        45.0,
+        315.0
+      ],
+      [
+        60.0,
+        0.0
+      ],
+      [
+        60.0,
+        45.0
+      ],
+      [
+        60.0,
+        90.0
+      ],
+      [
+        60.0,
+        135.0
+      ],
+      [
+        60.0,
+        180.0
+      ],
+      [
+        60.0,
+        225.0
+      ],
+      [
+        60.0,
+        270.0
+      ],
+      [
+        60.0,
+        315.0
+      ]
+    ],
+    "points": [
+      {
+        "point": "usfq_cumbaya",
+        "lat_deg": -0.1981981981981982,
+        "lon_deg": -78.4329078863361,
+        "R_ref_GV": null
+      }
+    ]
+  },
+  "seed": null,
+  "inputs_sha256": {
+    "config/sites.yaml": "1080e0fac23afedbcc6741e604a219f193040c78858acf81cca5af60007347e5",
+    ".venv/lib/python3.13/site-packages/ppigrf/IGRF14.shc": "717f6dce821a8f2bfcc6a77f79cc227ba91f61aeb458d5433e8c72450d48f8e0"
+  },
+  "outputs": [
+    "cutoffs.csv",
+    "scans/"
+  ],
+  "wall_time_s": 5155.435147879005,
+  "peak_rss_MB": 111.0234375,
+  "peak_rss_children_MB": 107.36328125,
+  "status": "ok",
+  "notes": ""
+}
